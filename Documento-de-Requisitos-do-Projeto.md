@@ -26,40 +26,25 @@ Implementação do software pela equipe, dentro das metodologias estabelecidas, 
 ## 3. Requisitos funcionais desejáveis
 
 * O sistema deve ter um site de captura
-
 * O sistema deve limitar o acesso inicial apenas ao site de captura
-
 * O sistema deve permitir login no facebook para que o usuário curta uma página pre-configurada
-
 * O sistema deve permitir que tempo de conexão do usuário seja configurável
-
 * O sistema deve permitir que o limite de tráfego na internet por usuário seja configurável
-
 * O sistema deve permitir configurar o número de conexões simultâneas
-
 * O sistema deve capturar informações sobre o usuário
-
 * O sistema deve manter informações sobre o usuário no banco de dados
 
 
 ## 4. Requisitos não funcionais
 
 * O usuário deve possuir uma conta no facebook
-
 * O aparelho do usuário deve ser compatível com WiFi
-
 * Garantia de segurança na conexão
-
 * O acesso à internet em sites que não sejam o de captura só será permitido caso o usuário execute a ação social
-
 * Toda requisição deve ser respondida em no máximo 10 segundos
-
 * A taxa de sucesso nas requisições deverá ser de no mínimo 95%
-
 * O tempo ideal de carregamento inicial é de no máximo 20 segundos
-
 * A disponibilidade do sistema deve ser de no mínimo 99% do tempo em que o estabelecimento estiver operante por ano.
-
 * O sistema deverá ser feito, idealmente, para rodar em um Raspberry Pi
 
 
@@ -83,7 +68,6 @@ Por atuar com moedas de troca em redes sociais, este sistema atua também em uma
 Os fatores que limitaram as alternativas da equipe na criação dos requisitos estão listados a seguir.
 
 * O projeto só possui um entrevistado, o patrocinador e professor da disciplina a qual o projeto se refere.
-
 * Somente os principais requisitos foras listados
 
 
