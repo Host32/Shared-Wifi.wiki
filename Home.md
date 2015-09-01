@@ -11,13 +11,13 @@ O principal objetivo deste modelo é excluir a necessidade  de uso de senhas ao 
 
 ##Disciplinas envolvidas:
 
-Gerência de Projetos - Professora [Daniella Barros](https://github.com/daniellainacio)
-Sistemas Embarcados - Professor [Vinicius Maciel](https://github.com/trumae)
+* Gerência de Projetos - Professora [Daniella Barros](https://github.com/daniellainacio)
+* Sistemas Embarcados - Professor [Vinicius Maciel](https://github.com/trumae)
 
 ##Grupo do Projeto:
 
-[Caroline Ferreira](https://github.com/kkarollinee)
-[Denis Wilson](https://github.com/DenisWP)
-[Ivan Miranda](https://github.com/Host32)
-[Maily Oliveira](https://github.com/mailyosantos)
-[Rafael Turquetti] (https://github.com/rturquetti)
+* [Caroline Ferreira](https://github.com/kkarollinee)
+* [Denis Wilson](https://github.com/DenisWP)
+* [Ivan Miranda](https://github.com/Host32)
+* [Maily Oliveira](https://github.com/mailyosantos)
+* [Rafael Turquetti] (https://github.com/rturquetti)
