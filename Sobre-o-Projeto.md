@@ -4,11 +4,17 @@ Shared-wifi é um projeto interdisciplinar, que está sendo desenvolvido por alu
 
 Este projeto, visa criar um Software que tem como principal funcionalidade administrar o acesso à internet em estabelecimentos comerciais para clientes, como por exemplo, lanchonetes e bares.
 
-Após 'curtir'ou 'compartilhar' a página do estabelecimento ou então fazer 'Check-in" através de uma rede social,  o cliente recebe o acesso a internet do estabelecimento sem restrições.
-O principal objetivo deste modelo é excluir a necessidade  de uso de senhas ao mesmo tempo que proporciona propaganda do estabelecimento nas redes sociais.
+#Objetivo
+
+Excluir a necessidade do uso de senhas de acesso à wi-fi, ao mesmo tempo que proporciona oportunidades de propaganda do estabelecimento nas redes sociais.
 
 #Como Funciona
-1. 
+
+1. O cliente conecta a wi-fi do estabelecimento (Ela não possui senha) e então é redirecionado a nossa página inicial quando tenta conectar a qualquer site da internet.
+
+2. Nesta página inicial, temos um botão onde o cliente pagará para usar a internet. Espere! Ele não pagará com dinheiro. Mas sim com uma moeda social: "Curtir", "Compartilhar" ou "Check-in" da página de seu estabelecimento. Simples, não?
+
+3. Após logar com sua conta do Facebook nesta página e pagar com a Moeda Social, o cliente obterá acesso liberado a internet.
 
 ##Disciplinas envolvidas:
 
